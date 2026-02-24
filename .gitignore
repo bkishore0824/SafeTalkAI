@@ -1,0 +1,4 @@
+backend/models/
+*.bin
+venv/
+.env
